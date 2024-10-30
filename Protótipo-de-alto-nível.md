@@ -2,32 +2,32 @@
 
 <h3> As duas primeiras paginas tem como finalidade mostrar ao usuario informações como as principais noticias do mundo dos games, teorias, misterios e easter eggs dos jogos antigos. </h3>
 
-![png1](https://github.com/user-attachments/assets/6af0fa7b-9b0b-48db-9296-dd769e3e4d6e)
+![png1](https://github.com/user-attachments/assets/d5a13470-c6cf-446d-b270-ee07c4f6e805)
 
 -------------------------------------
 
 <h3> A primeira é uma visualização do artigo selecionado na pagina anterior e a segunda é basicamente a pagina de filtros de busca na qual se voce 
 clicar por mais de 5 segundos em um elemento seja ele produtora console ou os jogos vc vai pra uma pagina detalhando mais sobre. </h3>
 
-![png2](https://github.com/user-attachments/assets/e0da533b-1c0e-4e21-a198-55b41de1eebb)
+![png2](https://github.com/user-attachments/assets/828e58a3-191e-4a08-8fda-be1461216211)
 
 -------------------------------------
 
 <h3> Esta primeira pagina é a visualização de quando voce seleciona uma produtora e a segunda e no caso dos consoles. </h3>
 
-![png3](https://github.com/user-attachments/assets/c84ba36a-ce1b-4bfd-bb4f-5d88754b24bf)
+![png3](https://github.com/user-attachments/assets/a1ed2732-f40f-45ed-9ec6-2fa18507d7b6)
 
 -------------------------------------
 
 <h3> Já esta é a visualização detalhada dos jogos e a segunda é dos eventos em que contara com uma lista de eventos e um mapa dos mais proximos de voce. Utilizando o sensor de localização </h3>
 
-![png4](https://github.com/user-attachments/assets/887498c2-7331-4b35-a3b5-b1a3239bf7cf)
+![png4](https://github.com/user-attachments/assets/463077ce-dbb1-4dd9-920e-ccf1808133d1)
 
 -------------------------------------
 
 <h3> Por ultimo temos o nosso mini-Tamagotchi que sera utilizado alguns sensores para promover uma melhor interação, ele tem como objetivo simular o brinquedo que fez parte da infancia de muita gente. </h3>
 
-![png5](https://github.com/user-attachments/assets/f3c0d3a5-2c99-4014-82db-7a6ba8f1fb43)
+![png5](https://github.com/user-attachments/assets/a583e148-d264-4b5a-91d8-a6063593b1a1)
 
 
 ----------------------
