@@ -1,3 +1,16 @@
+Protótipo:
+
+
+![png1](https://github.com/user-attachments/assets/6d435fbd-73a9-46e5-a299-cfaf25689237)
+![png2](https://github.com/user-attachments/assets/d0165794-83d6-405e-b0d3-53a0b97136b4)
+![png3](https://github.com/user-attachments/assets/2b172431-e242-4395-89a5-238899171662)
+![png4](https://github.com/user-attachments/assets/e9401b22-d3b6-411f-90cc-74cb6bd51e0d)
+![png5](https://github.com/user-attachments/assets/4c1de8fa-4f7c-45cc-b83a-4e58b21d2580)
+
+
+
+
+----------------------
 Descrição dos Widgets:
 
 <h3> 1. Scaffold </h3>
