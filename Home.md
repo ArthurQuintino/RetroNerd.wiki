@@ -1,4 +1,4 @@
 Bem Vindo(a) ao RetroNerd
 
 ## Objetivo da Aplicação
-<p> Temos como objetivo expalhar e relembrar a cultura gamer dos anos 90, fornecendo diversos recursos como: uma simulação nostalgica de um tamagotchi, grande brinquedo que fez parte da infancia de muita gente. Alem de novas informações, teorias, misterios que ainda devem ser resolvidos, alem de informações complementares sobre os consoles e os jogos. </p>
+<p> Nosso objetivo é preservar e relembrar a cultura gamer dos anos 90, oferecendo uma variedade de recursos, incluindo uma simulação nostálgica de um Tamagotchi, um dos brinquedos que marcou a infância de muitos. Além disso, disponibilizaremos novas informações, teorias e mistérios que ainda aguardam resolução, assim como detalhes complementares sobre consoles e jogos dessa época. </p>
