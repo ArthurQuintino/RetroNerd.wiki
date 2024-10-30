@@ -11,8 +11,8 @@ Nerd que e um termo relacionado a pessoas que gostam de jogos e de outros quesit
 
 ## Sumario Wiki
 
-[Objetivo da Aplicação](https://github.com/ArthurQuintino/RetroNerd/wiki#objetivo-da-aplica%C3%A7%C3%A3o)
-[Por que o nome RetroNerd?](https://github.com/ArthurQuintino/RetroNerd/wiki#por-que-o-nome-retronerd)
-[Diagrama de Classes](https://github.com/ArthurQuintino/RetroNerd/wiki/Diagrama-de-Classes#diagrama-de-classes)
-[Protótipo da Aplicação](https://github.com/ArthurQuintino/RetroNerd/wiki/Prot%C3%B3tipo-de-alto-n%C3%ADvel#prot%C3%B3tipo)
-[Descrição dos Widgets](Implementados:https://github.com/ArthurQuintino/RetroNerd/wiki/Prot%C3%B3tipo-de-alto-n%C3%ADvel#descri%C3%A7%C3%A3o-dos-widgets)
+[Objetivo da Aplicação](https://github.com/ArthurQuintino/RetroNerd/wiki#objetivo-da-aplica%C3%A7%C3%A3o)<br>
+[Por que o nome RetroNerd?](https://github.com/ArthurQuintino/RetroNerd/wiki#por-que-o-nome-retronerd)<br>
+[Diagrama de Classes](https://github.com/ArthurQuintino/RetroNerd/wiki/Diagrama-de-Classes#diagrama-de-classes)<br>
+[Protótipo da Aplicação](https://github.com/ArthurQuintino/RetroNerd/wiki/Prot%C3%B3tipo-de-alto-n%C3%ADvel#prot%C3%B3tipo)<br>
+[Descrição dos Widgets Implementados](https://github.com/ArthurQuintino/RetroNerd/wiki/Prot%C3%B3tipo-de-alto-n%C3%ADvel#descri%C3%A7%C3%A3o-dos-widgets)<br>
