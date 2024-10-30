@@ -1,4 +1,4 @@
-Protótipo:
+# Protótipo:
 
 
 ![png1](https://github.com/user-attachments/assets/6d435fbd-73a9-46e5-a299-cfaf25689237)
@@ -11,7 +11,7 @@ Protótipo:
 
 
 ----------------------
-Descrição dos Widgets:
+# Descrição dos Widgets:
 
 <h3> 1. Scaffold </h3>
 <p>Este widget servira como molde para nossa aplicação, atuando como um esqueleto.</p>
