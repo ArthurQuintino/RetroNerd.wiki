@@ -1,192 +1,194 @@
 Descrição dos Widgets:
 
-1. Scaffold
-Este widget servira como molde para nossa aplicação, atuando como um esqueleto.
+<h3> 1. Scaffold </h3>
+<p>Este widget servira como molde para nossa aplicação, atuando como um esqueleto.</p>
 
-Principais parâmetros:
-appBar : barra de navegação do aplicativo;
-body : o corpo do aplicativo, ou seja aquilo que irá receber todos os elementos/objetos;
+<h4>Principais parâmetros: </h4>
+<p>appBar : barra de navegação do aplicativo; <br>
+body : o corpo do aplicativo, ou seja aquilo que irá receber todos os elementos/objetos;</p>
 
-2. AppBar
-Por sua vez esse Widget simplificadamente servira para implementar a barra superior de navegação do aplicativo.
+<h3> 2. AppBar  </h3>
+<p> Por sua vez esse Widget simplificadamente servira para implementar a barra superior de navegação do aplicativo. </p>
 
-Principais parâmetros:
-Title: Text Para definir o título que ficara na nossa appBar;
-centerTitle: Para definir o título no centro da appBar;
-backgroundColor: Define a cor de fundo da appBar;
-textTheme: Define as propriedades e aparências do título ou texto da appbar.
+<h4> Principais parâmetros: </h4>
+<p> Title: Text Para definir o título que ficara na nossa appBar; <br>
+centerTitle: Para definir o título no centro da appBar; <br>
+backgroundColor: Define a cor de fundo da appBar; <br>
+textTheme: Define as propriedades e aparências do título ou texto da appbar. <br> </p>
 
-3. Text
-Este Widget servira para implementar textos na nossa aplicação, que sera colocado atraves das classes.
+<h3> 3. Text  </h3>
+<p>  Este Widget servira para implementar textos na nossa aplicação, que sera colocado atraves das classes. </p>
 
-Principais parâmetros:
-Posicionamento do texto: .textAling;
-Direcionamento do Texto: .textDirection;
-maxLines : quantidade maxima de linhas que haverá;
-style : Define questões de aparência(Tamanho e estilo da fonte e cor).
-
-
-4. Image
-Este widget servira para basicamente colocar imagens na nossa aplicação.
-
-Principais parâmetros:
-AssetImage: Consegue implementar imagens do banco local de assets;
-
-Width: Define a largura da imagem a ser mostrada;
-Height: Define a altura da imagem a ser mostrada;
-Alignment: Ajusta o alinhamento da imagem;
-
-Fit: encarrega-se de “encaixar” a imagem dentro do espaço disponibilizado, as opções mais usadas são:
-Cover (Cobrir) a imagem cobre todo o espaço até mesmo se precisar ser recortada;
-Fill (Preencher) Preenche todo o espaço, porém sem ser recortada, mas podendo ser distorcida;
-contain(contém) é basicamente a imagem aumentada ao máximo, porém sem ser distorcida ou recortada.
-
-BorderRadius: este define a imagem com uma borda arredondada;
-Border: Basicamente define bordas na imagem.
+<h4> Principais parâmetros: </h4>
+<p>  Posicionamento do texto: .textAling; <br>
+Direcionamento do Texto: .textDirection; <br>
+maxLines : quantidade maxima de linhas que haverá; <br>
+style : Define questões de aparência(Tamanho e estilo da fonte e cor). <br> </p>
 
 
+<h3> 4. Image </h3>
+<p> Este widget servira para basicamente colocar imagens na nossa aplicação.  </p>
 
-5. Column
-Este sera utilizado para comportar e suportar os elementos de forma vertical.
+<h4> Principais parâmetros: </h4>
+<p> AssetImage: Consegue implementar imagens do banco local de assets; <br> <br>
 
-Principais parâmetros:
-children: outros widgets que são inseridos na column;
-mainAxisAlignment: a forma de como os elementos serão alinhados verticalmente;
-mainAxisSize: serve para delimitar o tamanho da column.
+Width: Define a largura da imagem a ser mostrada; <br>
+Height: Define a altura da imagem a ser mostrada; <br>
+Alignment: Ajusta o alinhamento da imagem;  <br> <br>
 
+Fit: encarrega-se de “encaixar” a imagem dentro do espaço disponibilizado, as opções mais usadas são: <br> <br>
+Cover (Cobrir) a imagem cobre todo o espaço até mesmo se precisar ser recortada; <br>
+Fill (Preencher) Preenche todo o espaço, porém sem ser recortada, mas podendo ser distorcida; <br>
+contain(contém) é basicamente a imagem aumentada ao máximo, porém sem ser distorcida ou recortada. <br>
 
+BorderRadius: este define a imagem com uma borda arredondada; <br>
+Border: Basicamente define bordas na imagem. <br>
 
-6. flutter_image_slideshow 
+ </p>
 
-Será utilizado para a implementação do slideshow superior que vai estar passando automaticamente entre as imagens.
+<h3> 5. Column </h3>
+<p> Este sera utilizado para comportar e suportar os elementos de forma vertical. </p>
 
-Principais parâmetros:
-Width: Define a largura do slideshow a ser mostrada;
-Height: Define a altura do slideshow a ser mostrada;
-initialPage: Basicamente definara a pagina inicial do slideshow.
-indicatorColor: Define a cor da bolinha de navegação do slideshow.
-isLoop: define se o slideshow estara em loop (repetição)
-autoPlayInterval: define a velocidade de passagem das imagens do slideshow.
-
-
-7. List view
-
-Este sera utilizado para implementar uma lista vertical rolavel de itens. Por meio do metodo .Builder que sera construido automaticamente de acordo com a lista
-
-Principais Parâmetros:
-itemAccount: basicamente a quantidade de itens que tera a lista. normalmente se coloca o lenght da sua list.
-scrollDirection: é simplificadamente a direção do scroll vertical ou horizontal
-padding: cria um espaço dentro do elemento.
-
-8. List Tile 
-
-Esse sera utilizado para implementar os itens da ListView.
-
-Principais Parâmetros:
-leading: permite que um widget seja posicionado antes do text, ou seja nossos ícones;
-title: é o título principal de nossa "lista" de itens;
-onTap: quando o listTile for tocado, o CallBack será chamado.
+<h4> Principais parâmetros: </h4> <br>
+<p> children: outros widgets que são inseridos na column;  <br>
+mainAxisAlignment: a forma de como os elementos serão alinhados verticalmente; <br>
+mainAxisSize: serve para delimitar o tamanho da column. <br>
+</p>
 
 
-9. BottomNavigationBar
+<h3> 6. flutter_image_slideshow </h3>
 
-Será utilizada para implementar a barra inferior de navegação.
+<p>Será utilizado para a implementação do slideshow superior que vai estar passando automaticamente entre as imagens.</p>
 
+<h4> Principais parâmetros: </h4>
+<p>Width: Define a largura do slideshow a ser mostrada; <br>
+Height: Define a altura do slideshow a ser mostrada; <br>
+initialPage: Basicamente definara a pagina inicial do slideshow. <br>
+indicatorColor: Define a cor da bolinha de navegação do slideshow. <br>
+isLoop: define se o slideshow estara em loop (repetição) <br>
+autoPlayInterval: define a velocidade de passagem das imagens do slideshow. <br>
+</p>
 
-Principais Parâmetros:
-BottomNavigationBarItem: sera os itens da barra de navegação.
-icon: definir os icones dos itens.
-label: definir o texto inferior dos itens.
-currentIndex: sera a pagina em que o usuario se encontra atualmente.
-onTap: executara a função que levara para a outra pagina.
-selectedItemColor: mudara a cor do item ao clicar e ser direcionado para a outra pagina
+<h3> 7. List view </h3>
 
+<p> Este sera utilizado para implementar uma lista vertical rolavel de itens. Por meio do metodo .Builder que sera construido automaticamente de acordo com a lista</p>
 
+<h4>Principais Parâmetros:</h4>
+<p> itemAccount: basicamente a quantidade de itens que tera a lista. normalmente se coloca o lenght da sua list. <br>
+scrollDirection: é simplificadamente a direção do scroll vertical ou horizontal <br>
+padding: cria um espaço dentro do elemento. <br>
+</p>
 
-10. Container
+<h3> 8. List Tile <h3>
 
-Será utilizado para comportar widgets filhos e personalizar especificas areas.
+<p> Esse sera utilizado para implementar os itens da ListView.<p>
 
-Principais parâmetros:
-children: widgets que serão inseridos no container;
-Width: Define a largura da imagem a ser mostrada;
-Height: Define a altura da imagem a ser mostrada;
-Color: Ajusta a cor do container;
-Margin: Ajusta a margem do container;
-BorderRadius: este define o container com uma borda arredondada;
-Border: Basicamente define as bordas do container;
-transform: Serve para manipular a posição do container, dimensionando ou rotacionando;
-padding: cria um “espaço” em volta do elemento dentro das bordas delimitadas;
-Alignment: ajusta o alinhamento do conteúdo do container;
-
-
-11. TextField
-
-Este sera utilizado para a entrada de dados para o processamento dos dados e assim mostrar os resultados requeridos na lista.
-
-Principais parâmetros:
-
-border: definira a borda da caixa de texto.
-labelText: definira o texto de visualização da caixa.
-onChanged: sera utilizado para quando o usuario mudar o valor ele executar uma função.
-Controller: sera utilizado para manipular os dados inseridos pelo o usuario.
+<h4> Principais Parâmetros: </h4>
+<p> leading: permite que um widget seja posicionado antes do text, ou seja nossos ícones; <br>
+title: é o título principal de nossa "lista" de itens; <br>
+onTap: quando o listTile for tocado, o CallBack será chamado. <br> </p>
 
 
-12. Flutter_map
+<h3>9. BottomNavigationBar</h3>
 
-Este sera utilizado para a implementação do nosso mapa interativo.
+<p>Será utilizada para implementar a barra inferior de navegação.</p>
 
 
-Principais Parâmetros:
-options: configurações do mapa que só é possível ser utilizado através do MapOptions.
-MapOptions: possui diversos parâmetros para se utilizar, iremos usar o Center e as variações do zoom.
-.zoom: Nível de zoom inicial do zoom;
-.minZoom: Nível mínimo do zoom;
-.MaxZoom: Nível máximo do zoom.
+<h4>Principais Parâmetros:</h4>
+<p>BottomNavigationBarItem: sera os itens da barra de navegação. <br>
+icon: definir os icones dos itens. <br>
+label: definir o texto inferior dos itens. <br>
+currentIndex: sera a pagina em que o usuario se encontra atualmente. <br>
+onTap: executara a função que levara para a outra pagina. <br>
+selectedItemColor: mudara a cor do item ao clicar e ser direcionado para a outra pagina <br> </p>
 
-plugin: flutter_map_location_marker
 
-sera utilizado para mostrar a localização do usuario.
 
+<h3>10. Container</h3>
+
+<p>Será utilizado para comportar widgets filhos e personalizar especificas areas.</p>
+
+<h4>Principais parâmetros:</h4>
+<p>children: widgets que serão inseridos no container; <br>
+Width: Define a largura da imagem a ser mostrada; <br>
+Height: Define a altura da imagem a ser mostrada; <br>
+Color: Ajusta a cor do container; <br>
+Margin: Ajusta a margem do container; <br>
+BorderRadius: este define o container com uma borda arredondada; <br>
+Border: Basicamente define as bordas do container; <br>
+transform: Serve para manipular a posição do container, dimensionando ou rotacionando; <br>
+padding: cria um “espaço” em volta do elemento dentro das bordas delimitadas; <br>
+Alignment: ajusta o alinhamento do conteúdo do container; <br> </p>
+
+
+<h3> 11. TextField </h3>
+
+<p>Este sera utilizado para a entrada de dados para o processamento dos dados e assim mostrar os resultados requeridos na lista.</p>
+
+<h4>Principais parâmetros:</h4>
+
+<p>border: definira a borda da caixa de texto. <br>
+labelText: definira o texto de visualização da caixa. <br>
+onChanged: sera utilizado para quando o usuario mudar o valor ele executar uma função. <br>
+Controller: sera utilizado para manipular os dados inseridos pelo o usuario. <br> </p>
+
+
+<h3>12. Flutter_map</h3>
+
+<p>Este sera utilizado para a implementação do nosso mapa interativo.<p/>
+
+
+<h4>Principais Parâmetros:<h4>
+<p> options: configurações do mapa que só é possível ser utilizado através do MapOptions. <br>
+MapOptions: possui diversos parâmetros para se utilizar, iremos usar o Center e as variações do zoom. <br> <br>
+.zoom: Nível de zoom inicial do zoom; <br>
+.minZoom: Nível mínimo do zoom; <br>
+.MaxZoom: Nível máximo do zoom. <br>
+<br>
+plugin: flutter_map_location_marker<br>
+<br>
+sera utilizado para mostrar a localização do usuario. <br>
+<br>
 link: https://github.com/tlserver/flutter_map_location_marker
+</p>
 
 
-13. AnimatedContainer
+<h3> 13. AnimatedContainer</h3>
 
-Este sera utilizado para a implementação de pequenas animações no nosso tamagotchi
+<p>Este sera utilizado para a implementação de pequenas animações no nosso tamagotchi</p>
 
-Principais Parâmetros:
+<h4>Principais Parâmetros:</h4>
 
-duration: definara a duração da animação em segundos
-transform: Permite aplicar rotações ao container
-curve: Define a curva de animação.
+<p> duration: definara a duração da animação em segundos <br>
+transform: Permite aplicar rotações ao container <br>
+curve: Define a curva de animação. <br> </p>
 
-14. Stack
+<h3>14. Stack</h3>
 
-Sera utilizado para mostrar pequenos icons que definara se o tamagotchi esta feliz ou triste sobrepondo os outros widgets.
+<p>Sera utilizado para mostrar pequenos icons que definara se o tamagotchi esta feliz ou triste sobrepondo os outros widgets.</p>
 
-Principais Parâmetros:
-Icons: para definir os icones.
+<h4>Principais Parâmetros:</h4>
+<p>Icons: para definir os icones.</p>
 
-15. Row
+<h3> 15. Row</h3>
 
-Este sera utilizado para organizar os botões em uma linha horizontal, para ir para outras paginas no tamagotchi
+<p>Este sera utilizado para organizar os botões em uma linha horizontal, para ir para outras paginas no tamagotchi</p>
 
-Principais Parâmetros:
-children: widgets que serão inseridos nesta linha horizontal;
-mainAxisAlignment: a forma de como os elementos serão alinhados horizontalmente;
-mainAxisSize: serve para delimitar o tamanho do row.
+<h4>Principais Parâmetros:</h4>
+<p>children: widgets que serão inseridos nesta linha horizontal;<br>
+mainAxisAlignment: a forma de como os elementos serão alinhados horizontalmente;<br>
+mainAxisSize: serve para delimitar o tamanho do row. <br></p>
 
 
-16. ElevatedButton
+<h3>16. ElevatedButton</h3>
 
-Este é utilizado para criar botões com caracteristicas pre-definidas
+<p>Este é utilizado para criar botões com caracteristicas pre-definidas</p>
 
-Principais parâmetros:
-onPressed() Este parâmetro é para quando o botão for pressionado, ele executar alguma ação, nesse caso, o botão está sendo utilizado para direcionar para outra página, logo essa funcionalidade devera ser implantada nesse parâmetro.
-Text: Define o Texto
-Style: Serve para definir alguns parâmetros de estilo como cor de fundo ou elevação do botão
-backgroundColor: Cor de fundo
-Elevation: Faz um efeito visual de elevação do botão
-Shape: Serve para definir o arredondamento da figura
-BorderRadius: determina o raio da borda
+<h4>Principais parâmetros:</h4>
+<p>onPressed() Este parâmetro é para quando o botão for pressionado, ele executar alguma ação, nesse caso, o botão está sendo utilizado para direcionar para outra página, logo essa funcionalidade devera ser implantada nesse parâmetro. <br>
+Text: Define o Texto do botão <br>
+Style: Serve para definir alguns parâmetros de estilo como cor de fundo ou elevação do botão <br>
+backgroundColor: Cor de fundo <br>
+Elevation: Faz um efeito visual de elevação do botão <br>
+Shape: Serve para definir o arredondamento da figura<br>
+BorderRadius: determina o raio da borda<br> </p>
