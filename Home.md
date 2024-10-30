@@ -7,4 +7,4 @@
 
 <p> O nome RetroNerd se deu devido a junção de 2 Palavras: </p>
 <p>Retro que remete a nostalgia e antigo <br>
-Nerd que e um termo relacionado a pessoas que gostam de jogos e de outros quesitos.</p>
+Nerd que é um termo relacionado a pessoas que gostam de jogos e de outros quesitos.</p>
