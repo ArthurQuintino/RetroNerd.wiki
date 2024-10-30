@@ -14,7 +14,9 @@ clicar por mais de 5 segundos em um elemento seja ele produtora console ou os jo
 
 ![png3](https://github.com/user-attachments/assets/2b172431-e242-4395-89a5-238899171662)
 <h3> Esta primeira pagina é a visualização de quando voce seleciona uma produtora e a segunda e no caso dos consoles. </h3>
+
 -------------------------------------
+
 ![png4](https://github.com/user-attachments/assets/e9401b22-d3b6-411f-90cc-74cb6bd51e0d)
 <h3> Já esta é a visualização detalhada dos jogos e a segunda é dos eventos em que contara com uma lista de eventos e um mapa dos mais proximos de voce. Utilizando o sensor de localização </h3>
 
